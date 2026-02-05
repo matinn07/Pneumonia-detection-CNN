@@ -1,30 +1,129 @@
-# Medical-AI
-# Image-Classification-using-CNN
+# 🫁 Pneumonia Detection Using CNN (Chest X-Ray Images)
 
-![index](https://user-images.githubusercontent.com/69073063/122219516-cc78ce80-ceaf-11eb-9907-40d813d810c9.png)
+![Python](https://img.shields.io/badge/Python-3.8+-blue)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-Keras-orange)
+![Deep Learning](https://img.shields.io/badge/Deep%20Learning-CNN-success)
+![Medical AI](https://img.shields.io/badge/Domain-Medical%20Imaging-red)
 
-Pneumonia detection from X-ray images using Convolution Neural Network
+---
 
-Content
+## 📌 Project Summary (TL;DR)
+Built a **CNN-based deep learning model** to automatically detect **Pneumonia from Chest X-ray images**, achieving **93.1% test accuracy** and **97.6% recall**, which is critical for medical diagnosis.
 
-The dataset is organized into 3 folders (train, test, val) and contains subfolders for each image category (Pneumonia/Normal). There are 5,863 X-Ray images (JPEG) and 2 categories (Pneumonia/Normal).
+✔ End-to-end ML pipeline  
+✔ Real-world healthcare use case  
+✔ Strong evaluation metrics  
 
-Chest X-ray images (anterior-posterior) were selected from retrospective cohorts of pediatric patients of one to five years old from Guangzhou Women and Children’s Medical Center, Guangzhou. All chest X-ray imaging was performed as part of patients’ routine clinical care.
+---
 
-For the analysis of chest x-ray images, all chest radiographs were initially screened for quality control by removing all low quality or unreadable scans. The diagnoses for the images were then graded by two expert physicians before being cleared for training the AI system. In order to account for any grading errors, the evaluation set was also checked by a third expert.
+## 👨‍💻 Author
+**Matin Raheman Nadaf**  
+B.Tech – Computer Science & Engineering  
 
-![Screenshot_20210616_141819](https://user-images.githubusercontent.com/69073063/122218143-693a6c80-ceae-11eb-9ba0-b93199aaa355.png)
+---
 
-A Convolution neural network was build using keras and Tensorflow
+## 🎯 Problem & Motivation
+Manual pneumonia diagnosis from X-rays:
+- Requires expert radiologists  
+- Is time-consuming  
+- Risks missed or late diagnosis  
 
-![Screenshot_20210616_142047](https://user-images.githubusercontent.com/69073063/122218813-190fda00-ceaf-11eb-96b4-ee5b240e54a6.png)
+This project automates detection using **Deep Learning**, improving **speed, consistency, and reliability**.
 
-Evaluation metrics:
+---
 
-![Screenshot_20210616_142202](https://user-images.githubusercontent.com/69073063/122218847-23ca6f00-ceaf-11eb-8005-d6797acf426d.png)
+## 🧠 Solution Approach
+- Formulated the problem as **binary image classification**
+- Designed and trained a **Convolutional Neural Network (CNN)**
+- Evaluated performance using **accuracy, precision, recall, F1-score**
+- Focused on **high recall** to minimize false negatives
 
-visualization of some of the predicted images with percentage %
+---
 
-![Screenshot_20210616_142122](https://user-images.githubusercontent.com/69073063/122218901-2d53d700-ceaf-11eb-9db3-98b7a8e7d2a9.png)
+## 📂 Dataset Overview
+- Chest X-ray images
+- Classes:
+  - **Normal**
+  - **Pneumonia**
+- Data split:
+  - Training
+  - Validation
+  - Test
 
-Did able to achieve the training accuracy of **96.68 %** and the testing accuracy of **93.10 %**. That's pretty decent, considering the size and the imbalance nature of the dataset.
+### Sample Dataset Images
+![Chest X-rays Dataset](Images/Chest_Xrays.png)
+
+---
+
+## 🏗️ Model Architecture
+- Convolution + ReLU layers for feature extraction
+- MaxPooling layers to reduce spatial dimensions
+- Fully Connected Dense layers
+- Sigmoid activation for binary classification
+
+---
+
+## ⚙️ Tech Stack
+- **Programming:** Python  
+- **Deep Learning:** TensorFlow, Keras  
+- **Data Processing:** NumPy  
+- **Visualization:** Matplotlib  
+- **Image Handling:** OpenCV  
+
+---
+
+## 📊 Results & Evaluation
+
+### 🔹 Test Performance
+- **Accuracy:** 93.10%
+- **Precision:** 91.81%
+- **Recall:** 97.69%
+- **F1-Score:** 94.65%
+- **Training Accuracy:** 96.68%
+
+> High recall ensures fewer pneumonia cases are missed — a key requirement in healthcare applications.
+
+### 🔹 Confusion Matrix
+![Evaluation Metrics](Images/Evaluation.png)
+
+
+---
+
+## 📈 Training Insights
+Training and validation curves show:
+- Stable learning behavior
+- Decreasing loss across epochs
+- Good generalization on unseen data
+
+![Accuracy & Loss Curves](Images/Model_accuracy_loss.png)
+
+---
+
+## 🔍 Sample Predictions
+Model outputs **probability of pneumonia** for unseen X-rays along with actual labels.
+
+![Model Output](Images/Output%20Classification.png)
+
+---
+
+## 🚀 Key Takeaways
+- Successfully built a **medical image classification system**
+- Achieved **industry-relevant evaluation metrics**
+- Demonstrated ability to handle **real-world ML workflows**
+
+---
+
+## 🔮 Future Improvements
+- Transfer Learning (ResNet, DenseNet, VGG)
+- Model explainability using Grad-CAM
+- Web deployment using Flask / FastAPI
+- Multi-class lung disease classification
+
+---
+
+## ⚠️ Disclaimer
+This project is intended for **educational and research purposes only** and is **not a substitute for professional medical diagnosis**.
+
+---
+
+⭐ If you found this project useful, feel free to star the repository!
